@@ -1,5 +1,29 @@
 # Setup-tools
 
+# install git 
+
+https://github.com/git-for-windows/git/releases/download/v2.54.0.windows.1/Git-2.54.0-64-bit.exe
+
+# Insatll Java ( Set path env )
+
+Java 17
+https://download.oracle.com/java/17/archive/jdk-17.0.12_windows-x64_bin.msi
+
+Java 21
+https://download.oracle.com/java/21/archive/jdk-21.0.10_windows-x64_bin.exe
+
+# Install Jenkins
+
+https://www.jenkins.io/download/
+
+# Docker ( window )
+
+https://docs.docker.com/desktop/setup/install/windows-install/
+
+# Install Terraform ( Set path env )
+
+https://releases.hashicorp.com/terraform/1.15.3/terraform_1.15.3_windows_386.zip
+
 # Install AWS CLI v2
 
 curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"
@@ -8,7 +32,7 @@ unzip awscliv2.zip
 sudo ./aws/install -i /usr/local/aws-cli -b /usr/local/bin --update
 aws configure
 
-# Install Docker
+# Install Docker ( Linux command ) 
 
 sudo apt-get update
 sudo apt install docker.io
